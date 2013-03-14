@@ -9,4 +9,4 @@ SoundCite is designed to work with virtually any site or theme design. The simpl
 * **Can I use an audio source other than SoundCloud?**
 SoundCloud is a great platform but we know you might want to use audio you host on a variety of other sources or your own servers. We're working on this too. Hopefully we can start expanding the potential sources soon.
 * **Can I help build new features for SoundCite?**
-Absolutely. Fork the project get involved. Send us feedback. Help us make SoundCite the tool you need and want it to be.
+Absolutely. [Fork the project](http://github.com/NUKnightLab/soundcite) and get involved. [Send us feedback](http://www.twitter.com/euphonos). Help us make SoundCite the tool you need and want it to be.
