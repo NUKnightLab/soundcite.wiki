@@ -2,7 +2,7 @@ Welcome to the soundcite wiki!
 
 
 ### Q&A
-* Do I need to know <code> to use SoundCite?
+* Do I need to know &lt;code&gt; to use SoundCite?
 Absolutely not. SoundCite is friction-free for media consumers and creators. If you can record audio, upload it to SoundCloud.com, click a few buttons and can cut & paste you are ready to embed your own audio. You won't have to write or read HTML, CSS or JavaScript to use SoundCite.
 * Can I customize what SoundCite looks like?
 SoundCite is designed to work with virtually any site or theme design. The simple shading of the links should compliment your design without any customization. But we know you may still want to change the size, color or shading so... we're working on it. Stay tuned. More customization will follow.
