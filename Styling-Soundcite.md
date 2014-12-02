@@ -1,6 +1,6 @@
 You can change how Soundcite clips appear in the browser by overriding the CSS rules. The CSS classes which are applied to a Soundcite clip are
 * `soundcite` (from the moment the page loads)
-* `soundcite-loaded` (as soon as the sound has been loaded from SoundCloud or your server and is playable
+* `soundcite-loaded` (as soon as the sound has been loaded from SoundCloud or your server and is playable)
 * `soundcite-play` (as soon as the sound has been loaded, until the sound is playing and after it is paused or stops)
 * `soundcite-pause` (while the sound is playing)
 
