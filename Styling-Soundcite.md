@@ -6,7 +6,14 @@ You can change how Soundcite clips appear in the browser by overriding the CSS r
 
 You can see the default styles in the [player.css](http://cdn.knightlab.com/libs/soundcite/latest/css/player.css) file.
 
-We are working on some strategies to allow you to style the "progress bar" using CSS, but right now, you must write a little bit of JavaScript if you want to change the way Soundcite shows how much of a clip has been played. Please note that this is subject to change, because we'd much prefer to use an all CSS solution. 
+Note that to support animating progress as a clip plays, there is a different process for changing the color of the clip. You set it using Javascript, like this:
 
-You can see an example in [custom-progress.html](https://github.com/NUKnightLab/soundcite/blob/master/homepage/custom-progress.html). Basically, in a `<script>` tag in your page, define a `SOUNDCITE_CONFIG` dictionary with a key called `update_playing_element`. The value of this key should be a javascript function with the signature `function(el,percentage){}`, where `el` is the DOM element which represents the playing sound and `percentage` is a number from 0-100 which represents the percentage of the total clip time which has elapsed. 
+```js
+SOUNDCITE_CONFIG = {
+  background_color: '#00FF00'
+}
+```
+You can use any CSS hex color, but named colors are not supported. The transparency is not changeable through this setting. 
+
+If you want to take more control, you can define your own function for updating the playing element. You can see an example in [custom-progress.html](https://github.com/NUKnightLab/soundcite/blob/master/homepage/custom-progress.html). Basically, in a `<script>` tag in your page, define a `SOUNDCITE_CONFIG` dictionary with a key called `update_playing_element`. The value of this key should be a javascript function with the signature `function(el,percentage){}`, where `el` is the DOM element which represents the playing sound and `percentage` is a number from 0-100 which represents the percentage of the total clip time which has elapsed. 
  
